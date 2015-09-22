@@ -1,4 +1,4 @@
-# wEasy quickstart
+## Quickstart
 
 In this article there is a description of how to quickly start with wEasy.
 
@@ -9,7 +9,7 @@ In this article there is a description of how to quickly start with wEasy.
 * Tomcat
 * PostgreSQL
 
-**Step by step**
+**Step by step description**
 
 1. Create directory on your pc and clone the project to it.
 2. Create database and tables: In script directory you will find scripts directory that contains script for creating tables and fills tables with some data. Before running the script create database with name weasy. In this database run the script (create tables).
